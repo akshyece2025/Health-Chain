@@ -1,0 +1,25 @@
+============================================================
+         HEALTH CHAIN VACCINATION CERTIFICATE
+============================================================
+
+  Certificate No : CERT-HC001-01
+  Issued Date    : 2026-03-23
+
+  ── Beneficiary Details ────────────────────────────
+  Name           : Arjun Kumar
+  Beneficiary ID : HC001
+  Age            : 25 years
+
+  ── Vaccination Details ────────────────────────────
+  Vaccine        : COVID-19
+  Dose Number    : 1
+  Date Given     : 2025-01-10
+  Next Due Date  : 2025-02-10
+
+  ── Status ─────────────────────────────────────────
+  This certifies that the above named beneficiary has
+  successfully received the mentioned vaccine dose.
+
+============================================================
+       Health Chain - Digital Immunization Tracker
+============================================================

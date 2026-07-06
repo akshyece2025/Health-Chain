@@ -1,0 +1,36 @@
+============================================================
+     HEALTH CHAIN - IMMUNIZATION SUMMARY REPORT
+     Generated: 2026-03-23 16:49
+============================================================
+
+  Total Records     : 8
+
+  Vaccine-wise Distribution:
+  ───────────────────────────────────
+  COVID-19                 : 3 dose(s)
+  DPT                      : 1 dose(s)
+  Hepatitis-B              : 2 dose(s)
+  MMR                      : 1 dose(s)
+  Polio                    : 1 dose(s)
+
+  Monthly Vaccination Count:
+  ───────────────────────────────────
+  2025-01  : 2 vaccination(s)
+  2025-02  : 2 vaccination(s)
+  2025-03  : 2 vaccination(s)
+  2025-04  : 2 vaccination(s)
+
+  All Records:
+  ───────────────────────────────────────────────────────
+  HC001      Arjun Kumar        COVID-19        Dose-1
+  HC002      Priya Sharma       COVID-19        Dose-2
+  HC003      Ravi Krishnan      Polio           Dose-3
+  HC004      Meena Devi         DPT             Dose-1
+  HC005      Suresh Babu        Hepatitis-B     Dose-1
+  HC006      Lakshmi R          MMR             Dose-1
+  HC007      Karthik V          COVID-19        Dose-1
+  HC008      Anjali S           Hepatitis-B     Dose-2
+
+============================================================
+              END OF REPORT
+============================================================

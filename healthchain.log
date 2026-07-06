@@ -1,0 +1,612 @@
+Watching for file changes with StatReloader
+C:\Users\hp\OneDrive\Desktop\Health Chain\core\models.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\hp\OneDrive\Desktop\Health Chain\core\views.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\hp\OneDrive\Desktop\Health Chain\core\urls.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\hp\OneDrive\Desktop\Health Chain\core\admin.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\hp\OneDrive\Desktop\Health Chain\core\admin.py changed, reloading.
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 302 0
+Error getting dashboard statistics: no such table: core_beneficiary
+Error getting due vaccinations: no such table: core_beneficiary
+Error getting vaccine distribution: no such table: core_beneficiary
+Error getting age group statistics: no such table: core_beneficiary
+Error generating monthly summary: no such table: core_beneficiary
+Error generating monthly summary: no such table: core_beneficiary
+Error generating monthly summary: no such table: core_beneficiary
+Error generating monthly summary: no such table: core_beneficiary
+Error generating monthly summary: no such table: core_beneficiary
+Error generating monthly summary: no such table: core_beneficiary
+Error in dashboard view: Template: C:\Users\hp\OneDrive\Desktop\Health Chain\core\templates\core\base.html, 'block' tag with name 'content' appears more than once
+Internal Server Error: /dashboard/
+Traceback (most recent call last):
+  File "C:\Users\hp\OneDrive\Desktop\Health Chain\core\views.py", line 92, in dashboard_view
+    return render(request, 'core/dashboard.html', context)
+  File "C:\Users\hp\AppData\Local\Programs\Python\Python314\Lib\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+  File "C:\Users\hp\AppData\Local\Programs\Python\Python314\Lib\site-packages\django\template\loader.py", line 62, in render_to_string
+    return template.render(context, request)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\hp\AppData\Local\Programs\Python\Python314\Lib\site-packages\django\template\backends\django.py", line 107, in render
+    return self.template.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\hp\AppData\Local\Programs\Python\Python314\Lib\site-packages\django\template\base.py", line 174, in render
+    return self._render(context)
+           ~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\hp\AppData\Local\Programs\Python\Python314\Lib\site-packages\django\template\base.py", line 166, in _render
+    return self.nodelist.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\hp\AppData\Local\Programs\Python\Python314\Lib\site-packages\django\template\base.py", line 1091, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\hp\AppData\Local\Programs\Python\Python314\Lib\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\hp\AppData\Local\Programs\Python\Python314\Lib\site-packages\django\template\loader_tags.py", line 135, in render
+    compiled_parent = self.get_parent(context)
+  File "C:\Users\hp\AppData\Local\Programs\Python\Python314\Lib\site-packages\django\template\loader_tags.py", line 132, in get_parent
+    return self.find_template(parent, context)
+           ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\hp\AppData\Local\Programs\Python\Python314\Lib\site-packages\django\template\loader_tags.py", line 110, in find_template
+    template, origin = context.template.engine.find_template(
+                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        template_name,
+        ^^^^^^^^^^^^^^
+        skip=history,
+        ^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\hp\AppData\Local\Programs\Python\Python314\Lib\site-packages\django\template\engine.py", line 159, in find_template
+    template = loader.get_template(name, skip=skip)
+  File "C:\Users\hp\AppData\Local\Programs\Python\Python314\Lib\site-packages\django\template\loaders\cached.py", line 57, in get_template
+    template = super().get_template(template_name, skip)
+  File "C:\Users\hp\AppData\Local\Programs\Python\Python314\Lib\site-packages\django\template\loaders\base.py", line 28, in get_template
+    return Template(
+        contents,
+    ...<2 lines>...
+        self.engine,
+    )
+  File "C:\Users\hp\AppData\Local\Programs\Python\Python314\Lib\site-packages\django\template\base.py", line 157, in __init__
+    self.nodelist = self.compile_nodelist()
+                    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\hp\AppData\Local\Programs\Python\Python314\Lib\site-packages\django\template\base.py", line 199, in compile_nodelist
+    nodelist = parser.parse()
+  File "C:\Users\hp\AppData\Local\Programs\Python\Python314\Lib\site-packages\django\template\base.py", line 585, in parse
+    raise self.error(token, e)
+  File "C:\Users\hp\AppData\Local\Programs\Python\Python314\Lib\site-packages\django\template\base.py", line 583, in parse
+    compiled_result = compile_func(self, token)
+  File "C:\Users\hp\AppData\Local\Programs\Python\Python314\Lib\site-packages\django\template\defaulttags.py", line 1008, in do_if
+    nodelist = parser.parse(("endif",))
+  File "C:\Users\hp\AppData\Local\Programs\Python\Python314\Lib\site-packages\django\template\base.py", line 585, in parse
+    raise self.error(token, e)
+  File "C:\Users\hp\AppData\Local\Programs\Python\Python314\Lib\site-packages\django\template\base.py", line 583, in parse
+    compiled_result = compile_func(self, token)
+  File "C:\Users\hp\AppData\Local\Programs\Python\Python314\Lib\site-packages\django\template\loader_tags.py", line 229, in do_block
+    raise TemplateSyntaxError(
+        "'%s' tag with name '%s' appears more than once" % (bits[0], block_name)
+    )
+django.template.exceptions.TemplateSyntaxError: Template: C:\Users\hp\OneDrive\Desktop\Health Chain\core\templates\core\base.html, 'block' tag with name 'content' appears more than once
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\hp\AppData\Local\Programs\Python\Python314\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\hp\AppData\Local\Programs\Python\Python314\Lib\site-packages\django\core\handlers\base.py", line 198, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\hp\AppData\Local\Programs\Python\Python314\Lib\site-packages\django\contrib\auth\decorators.py", line 59, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "C:\Users\hp\OneDrive\Desktop\Health Chain\core\views.py", line 97, in dashboard_view
+    return render(request, 'core/dashboard.html', {'error': str(e)})
+  File "C:\Users\hp\AppData\Local\Programs\Python\Python314\Lib\site-packages\django\shortcuts.py", line 25, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+  File "C:\Users\hp\AppData\Local\Programs\Python\Python314\Lib\site-packages\django\template\loader.py", line 62, in render_to_string
+    return template.render(context, request)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\hp\AppData\Local\Programs\Python\Python314\Lib\site-packages\django\template\backends\django.py", line 107, in render
+    return self.template.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\hp\AppData\Local\Programs\Python\Python314\Lib\site-packages\django\template\base.py", line 174, in render
+    return self._render(context)
+           ~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\hp\AppData\Local\Programs\Python\Python314\Lib\site-packages\django\template\base.py", line 166, in _render
+    return self.nodelist.render(context)
+           ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\hp\AppData\Local\Programs\Python\Python314\Lib\site-packages\django\template\base.py", line 1091, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+                               ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\hp\AppData\Local\Programs\Python\Python314\Lib\site-packages\django\template\base.py", line 1052, in render_annotated
+    return self.render(context)
+           ~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\hp\AppData\Local\Programs\Python\Python314\Lib\site-packages\django\template\loader_tags.py", line 135, in render
+    compiled_parent = self.get_parent(context)
+  File "C:\Users\hp\AppData\Local\Programs\Python\Python314\Lib\site-packages\django\template\loader_tags.py", line 132, in get_parent
+    return self.find_template(parent, context)
+           ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\hp\AppData\Local\Programs\Python\Python314\Lib\site-packages\django\template\loader_tags.py", line 110, in find_template
+    template, origin = context.template.engine.find_template(
+                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        template_name,
+        ^^^^^^^^^^^^^^
+        skip=history,
+        ^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\hp\AppData\Local\Programs\Python\Python314\Lib\site-packages\django\template\engine.py", line 159, in find_template
+    template = loader.get_template(name, skip=skip)
+  File "C:\Users\hp\AppData\Local\Programs\Python\Python314\Lib\site-packages\django\template\loaders\cached.py", line 57, in get_template
+    template = super().get_template(template_name, skip)
+  File "C:\Users\hp\AppData\Local\Programs\Python\Python314\Lib\site-packages\django\template\loaders\base.py", line 28, in get_template
+    return Template(
+        contents,
+    ...<2 lines>...
+        self.engine,
+    )
+  File "C:\Users\hp\AppData\Local\Programs\Python\Python314\Lib\site-packages\django\template\base.py", line 157, in __init__
+    self.nodelist = self.compile_nodelist()
+                    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\hp\AppData\Local\Programs\Python\Python314\Lib\site-packages\django\template\base.py", line 199, in compile_nodelist
+    nodelist = parser.parse()
+  File "C:\Users\hp\AppData\Local\Programs\Python\Python314\Lib\site-packages\django\template\base.py", line 585, in parse
+    raise self.error(token, e)
+  File "C:\Users\hp\AppData\Local\Programs\Python\Python314\Lib\site-packages\django\template\base.py", line 583, in parse
+    compiled_result = compile_func(self, token)
+  File "C:\Users\hp\AppData\Local\Programs\Python\Python314\Lib\site-packages\django\template\defaulttags.py", line 1008, in do_if
+    nodelist = parser.parse(("endif",))
+  File "C:\Users\hp\AppData\Local\Programs\Python\Python314\Lib\site-packages\django\template\base.py", line 585, in parse
+    raise self.error(token, e)
+  File "C:\Users\hp\AppData\Local\Programs\Python\Python314\Lib\site-packages\django\template\base.py", line 583, in parse
+    compiled_result = compile_func(self, token)
+  File "C:\Users\hp\AppData\Local\Programs\Python\Python314\Lib\site-packages\django\template\loader_tags.py", line 229, in do_block
+    raise TemplateSyntaxError(
+        "'%s' tag with name '%s' appears more than once" % (bits[0], block_name)
+    )
+django.template.exceptions.TemplateSyntaxError: Template: C:\Users\hp\OneDrive\Desktop\Health Chain\core\templates\core\base.html, 'block' tag with name 'content' appears more than once
+"GET /dashboard/ HTTP/1.1" 500 336055
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 302 0
+Error getting dashboard statistics: no such table: core_beneficiary
+Error getting due vaccinations: no such table: core_beneficiary
+Error getting vaccine distribution: no such table: core_beneficiary
+Error getting age group statistics: no such table: core_beneficiary
+Error generating monthly summary: no such table: core_beneficiary
+Error generating monthly summary: no such table: core_beneficiary
+Error generating monthly summary: no such table: core_beneficiary
+Error generating monthly summary: no such table: core_beneficiary
+Error generating monthly summary: no such table: core_beneficiary
+Error generating monthly summary: no such table: core_beneficiary
+Error in dashboard view: no such table: core_beneficiary
+"GET /dashboard/ HTTP/1.1" 200 18521
+Error in beneficiary list: no such table: core_beneficiary
+"GET /beneficiaries/ HTTP/1.1" 200 14066
+"GET /beneficiaries/create/ HTTP/1.1" 200 18935
+Error in beneficiary create: no such table: core_beneficiary
+"POST /beneficiaries/create/ HTTP/1.1" 302 0
+Error in beneficiary list: no such table: core_beneficiary
+"GET /beneficiaries/ HTTP/1.1" 200 14373
+Error getting dashboard statistics: no such table: core_beneficiary
+Error getting due vaccinations: no such table: core_beneficiary
+Error getting vaccine distribution: no such table: core_beneficiary
+Error getting age group statistics: no such table: core_beneficiary
+Error generating monthly summary: no such table: core_beneficiary
+Error generating monthly summary: no such table: core_beneficiary
+Error generating monthly summary: no such table: core_beneficiary
+Error generating monthly summary: no such table: core_beneficiary
+Error generating monthly summary: no such table: core_beneficiary
+Error generating monthly summary: no such table: core_beneficiary
+Error in dashboard view: no such table: core_beneficiary
+"GET /dashboard/ HTTP/1.1" 200 18217
+"GET /beneficiaries/create/ HTTP/1.1" 200 18935
+Error in beneficiary create: no such table: core_beneficiary
+"POST /beneficiaries/create/ HTTP/1.1" 302 0
+Error in beneficiary list: no such table: core_beneficiary
+"GET /beneficiaries/ HTTP/1.1" 200 14373
+Error getting dashboard statistics: no such table: core_beneficiary
+Error getting due vaccinations: no such table: core_beneficiary
+Error getting vaccine distribution: no such table: core_beneficiary
+Error getting age group statistics: no such table: core_beneficiary
+Error generating monthly summary: no such table: core_beneficiary
+Error generating monthly summary: no such table: core_beneficiary
+Error generating monthly summary: no such table: core_beneficiary
+Error generating monthly summary: no such table: core_beneficiary
+Error generating monthly summary: no such table: core_beneficiary
+Error generating monthly summary: no such table: core_beneficiary
+Error in dashboard view: no such table: core_beneficiary
+"GET /dashboard/ HTTP/1.1" 200 18217
+Error in beneficiary list: no such table: core_beneficiary
+"GET /beneficiaries/ HTTP/1.1" 200 14066
+"GET /beneficiaries/create/ HTTP/1.1" 200 18935
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 302 0
+"GET /dashboard/ HTTP/1.1" 200 108833
+"GET /beneficiaries/TEST-001/ HTTP/1.1" 200 19643
+"GET /dashboard/ HTTP/1.1" 200 108833
+"GET /beneficiaries/create/ HTTP/1.1" 200 18935
+Beneficiary created: ram by Akshayakumar
+"POST /beneficiaries/create/ HTTP/1.1" 302 0
+"GET /beneficiaries/d919e884-895f-4836-a9b7-b3605d78c08d/ HTTP/1.1" 200 20096
+"GET /dashboard/ HTTP/1.1" 200 111696
+"GET /beneficiaries/d919e884-895f-4836-a9b7-b3605d78c08d/ HTTP/1.1" 200 19743
+"GET /reports/generate/ HTTP/1.1" 200 19695
+Report generated: Vaccine Distribution Report by Akshayakumar
+"POST /reports/generate/ HTTP/1.1" 302 0
+Error in report detail: Template: C:\Users\hp\OneDrive\Desktop\Health Chain\core\templates\core\report_detail.html, Invalid filter: 'replace'
+"GET /reports/00b84049-b84f-40e5-a214-cf84ba197a72/ HTTP/1.1" 302 0
+"GET /dashboard/ HTTP/1.1" 200 112339
+"GET /reports/generate/ HTTP/1.1" 200 19695
+Report generated: Vaccine Distribution Report by Akshayakumar
+"POST /reports/generate/ HTTP/1.1" 302 0
+Error in report detail: Template: C:\Users\hp\OneDrive\Desktop\Health Chain\core\templates\core\report_detail.html, Invalid filter: 'replace'
+"GET /reports/3e7d1f3f-e4ca-4718-b4f2-6aaf1f5c9a1a/ HTTP/1.1" 302 0
+"GET /dashboard/ HTTP/1.1" 200 112339
+"GET /beneficiaries/create/ HTTP/1.1" 200 18935
+Beneficiary created: adhavan by Akshayakumar
+"POST /beneficiaries/create/ HTTP/1.1" 302 0
+"GET /beneficiaries/83313622-9520-4c9c-8a9f-56f23514e3d6/ HTTP/1.1" 200 20109
+Error generating certificate: 'charmap' codec can't encode characters in position 2-67: character maps to <undefined>
+"GET /beneficiaries/83313622-9520-4c9c-8a9f-56f23514e3d6/certificate/ HTTP/1.1" 302 0
+"GET /beneficiaries/83313622-9520-4c9c-8a9f-56f23514e3d6/ HTTP/1.1" 200 20095
+Error generating certificate: 'charmap' codec can't encode characters in position 2-67: character maps to <undefined>
+"GET /beneficiaries/83313622-9520-4c9c-8a9f-56f23514e3d6/certificate/ HTTP/1.1" 302 0
+"GET /beneficiaries/83313622-9520-4c9c-8a9f-56f23514e3d6/ HTTP/1.1" 200 20095
+Error generating certificate: 'charmap' codec can't encode characters in position 2-67: character maps to <undefined>
+"GET /beneficiaries/83313622-9520-4c9c-8a9f-56f23514e3d6/certificate/ HTTP/1.1" 302 0
+"GET /beneficiaries/83313622-9520-4c9c-8a9f-56f23514e3d6/ HTTP/1.1" 200 20095
+Error generating certificate: 'charmap' codec can't encode characters in position 2-67: character maps to <undefined>
+Error generating certificate: 'charmap' codec can't encode characters in position 2-67: character maps to <undefined>
+C:\Users\hp\OneDrive\Desktop\Health Chain\core\utils.py changed, reloading.
+C:\Users\hp\OneDrive\Desktop\Health Chain\core\utils.py changed, reloading.
+Watching for file changes with StatReloader
+Certificate generated for John Smith
+Watching for file changes with StatReloader
+Certificate generated for adhavan
+"GET /beneficiaries/83313622-9520-4c9c-8a9f-56f23514e3d6/certificate/ HTTP/1.1" 200 2439
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 302 0
+"GET /dashboard/ HTTP/1.1" 200 121679
+"GET /logout/ HTTP/1.1" 302 0
+"GET / HTTP/1.1" 200 12428
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 200 12071
+"POST / HTTP/1.1" 302 0
+"GET /dashboard/ HTTP/1.1" 200 121671
+Error generating vaccine chart: <matplotlib.backends.backend_agg.RendererAgg object at 0x00000285A73F0490>
+"GET /analytics/ HTTP/1.1" 200 98458
+Error generating trend chart: main thread is not in main loop
+- Broken pipe from ('127.0.0.1', 60389)
+"GET /reports/generate/ HTTP/1.1" 200 19695
+Report generated: Age Group Analysis Report by Akshayakumar
+"POST /reports/generate/ HTTP/1.1" 302 0
+Error in report detail: Template: C:\Users\hp\OneDrive\Desktop\Health Chain\core\templates\core\report_detail.html, Invalid filter: 'replace'
+"GET /reports/4a4f7407-ed02-4998-b520-25ba62a03ceb/ HTTP/1.1" 302 0
+"GET /dashboard/ HTTP/1.1" 200 121971
+"GET /beneficiaries/create/ HTTP/1.1" 200 18935
+"GET /beneficiaries/ HTTP/1.1" 200 22233
+"GET /beneficiaries/83313622-9520-4c9c-8a9f-56f23514e3d6/ HTTP/1.1" 200 19752
+Certificate generated for adhavan
+"GET /beneficiaries/83313622-9520-4c9c-8a9f-56f23514e3d6/certificate/ HTTP/1.1" 200 2439
+"GET /reports/generate/ HTTP/1.1" 200 20046
+C:\Users\hp\OneDrive\Desktop\Health Chain\core\utils.py changed, reloading.
+C:\Users\hp\OneDrive\Desktop\Health Chain\core\utils.py changed, reloading.
+Watching for file changes with StatReloader
+C:\Users\hp\OneDrive\Desktop\Health Chain\core\views.py changed, reloading.
+Watching for file changes with StatReloader
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 302 0
+"GET /dashboard/ HTTP/1.1" 200 121328
+"GET /beneficiaries/create/ HTTP/1.1" 200 18935
+"GET /reports/generate/ HTTP/1.1" 200 19695
+Report generated: Vaccine Distribution Report by Akshayakumar
+"POST /reports/generate/ HTTP/1.1" 302 0
+Error in report detail: Template: C:\Users\hp\OneDrive\Desktop\Health Chain\core\templates\core\report_detail.html, Invalid filter: 'replace'
+"GET /reports/41ae1c6b-767d-47f1-9bba-45003a368f5f/ HTTP/1.1" 302 0
+"GET /dashboard/ HTTP/1.1" 200 121971
+"GET /beneficiaries/ HTTP/1.1" 200 22233
+"GET /beneficiaries/83313622-9520-4c9c-8a9f-56f23514e3d6/ HTTP/1.1" 200 19752
+Certificate generated for adhavan
+"GET /beneficiaries/83313622-9520-4c9c-8a9f-56f23514e3d6/certificate/ HTTP/1.1" 200 2439
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 302 0
+"GET /dashboard/ HTTP/1.1" 200 121679
+"GET /logout/ HTTP/1.1" 302 0
+"GET / HTTP/1.1" 200 12428
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 200 12071
+"POST / HTTP/1.1" 302 0
+Forbidden (CSRF token from POST incorrect.): /
+"POST / HTTP/1.1" 403 2503
+- Broken pipe from ('127.0.0.1', 53288)
+C:\Users\hp\OneDrive\Desktop\Health Chain\healthchain\settings.py changed, reloading.
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 302 0
+"GET /dashboard/ HTTP/1.1" 200 121671
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 302 0
+"GET /dashboard/ HTTP/1.1" 200 121328
+"GET /logout/ HTTP/1.1" 302 0
+"GET / HTTP/1.1" 200 12428
+"POST / HTTP/1.1" 302 0
+Forbidden (CSRF token from POST incorrect.): /
+"POST / HTTP/1.1" 403 2503
+- Broken pipe from ('127.0.0.1', 60890)
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 302 0
+"GET /dashboard/ HTTP/1.1" 200 121671
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 302 0
+"GET /dashboard/ HTTP/1.1" 200 121328
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 302 0
+"GET /dashboard/ HTTP/1.1" 200 121328
+"GET /beneficiaries/ HTTP/1.1" 200 22233
+"GET /beneficiaries/83313622-9520-4c9c-8a9f-56f23514e3d6/ HTTP/1.1" 200 19752
+"GET /beneficiaries/create/ HTTP/1.1" 200 18935
+"POST /beneficiaries/create/ HTTP/1.1" 200 19568
+"GET /beneficiaries/ HTTP/1.1" 200 22233
+"GET /beneficiaries/create/ HTTP/1.1" 200 18935
+"POST /beneficiaries/create/ HTTP/1.1" 200 19573
+"POST /beneficiaries/create/ HTTP/1.1" 200 19568
+Beneficiary created: akshy by Akshayakumar
+"POST /beneficiaries/create/ HTTP/1.1" 302 0
+"GET /beneficiaries/4b7a00ad-884c-4179-8ca7-5567ce570ab1/ HTTP/1.1" 200 20103
+"GET /beneficiaries/create/ HTTP/1.1" 200 18935
+- Broken pipe from ('127.0.0.1', 55972)
+"GET /beneficiaries/ HTTP/1.1" 200 24559
+- Broken pipe from ('127.0.0.1', 50532)
+"GET /beneficiaries/create/ HTTP/1.1" 200 18935
+"GET /beneficiaries/ HTTP/1.1" 200 24559
+"GET /beneficiaries/create/ HTTP/1.1" 200 18935
+Beneficiary created: akshaya j by Akshayakumar
+"POST /beneficiaries/create/ HTTP/1.1" 302 0
+"GET /beneficiaries/27a87e1f-c46c-44ff-8e8e-564485791916/ HTTP/1.1" 200 20269
+"GET /beneficiaries/27a87e1f-c46c-44ff-8e8e-564485791916/update/ HTTP/1.1" 200 19755
+Beneficiary updated: akshaya j by Akshayakumar
+"POST /beneficiaries/27a87e1f-c46c-44ff-8e8e-564485791916/update/ HTTP/1.1" 302 0
+"GET /beneficiaries/27a87e1f-c46c-44ff-8e8e-564485791916/ HTTP/1.1" 200 20274
+"GET /beneficiaries/create/ HTTP/1.1" 200 18935
+Beneficiary created: surya by Akshayakumar
+"POST /beneficiaries/create/ HTTP/1.1" 302 0
+"GET /beneficiaries/f44293a6-abe7-43c2-8360-9915748bba03/ HTTP/1.1" 200 20671
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 302 0
+"GET /dashboard/ HTTP/1.1" 200 132035
+Not Found: /favicon.ico
+"GET /favicon.ico HTTP/1.1" 404 6010
+"GET /beneficiaries/create/ HTTP/1.1" 200 18935
+C:\Users\hp\OneDrive\Desktop\Health Chain\core\models.py changed, reloading.
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 302 0
+"GET /dashboard/ HTTP/1.1" 200 132035
+"GET /beneficiaries/create/ HTTP/1.1" 200 18931
+Beneficiary created: AKSHAYAKUMAR M by Akshayakumar
+"POST /beneficiaries/create/ HTTP/1.1" 302 0
+"GET /beneficiaries/e2a6c28c-0e54-407a-86f5-e4667442cfad/ HTTP/1.1" 200 20250
+"GET /dashboard/ HTTP/1.1" 200 134062
+"GET /analytics/ HTTP/1.1" 200 141320
+Data exported by Akshayakumar
+"GET /export/ HTTP/1.1" 200 1136
+"GET /dashboard/ HTTP/1.1" 200 134405
+"GET /beneficiaries/ HTTP/1.1" 200 31779
+"GET /analytics/ HTTP/1.1" 200 141320
+"GET /analytics/ HTTP/1.1" 200 141320
+"GET /reports/generate/ HTTP/1.1" 200 19695
+Report generated: Monthly Summary - April 2026 by Akshayakumar
+"POST /reports/generate/ HTTP/1.1" 302 0
+Error in report detail: Template: C:\Users\hp\OneDrive\Desktop\Health Chain\core\templates\core\report_detail.html, Invalid filter: 'replace'
+"GET /reports/3a4572c8-98f7-4eb2-a576-d69bda6d61d2/ HTTP/1.1" 302 0
+"GET /dashboard/ HTTP/1.1" 200 134705
+"GET /beneficiaries/ HTTP/1.1" 200 31779
+"GET /beneficiaries/TEST-001/ HTTP/1.1" 200 19643
+C:\Users\hp\OneDrive\Desktop\Health Chain\core\models.py changed, reloading.
+Watching for file changes with StatReloader
+"GET /beneficiaries/create/ HTTP/1.1" 200 18931
+"GET / HTTP/1.1" 302 0
+"GET /dashboard/ HTTP/1.1" 200 134062
+"GET /beneficiaries/create/ HTTP/1.1" 200 18931
+Beneficiary created: Ajay by Akshayakumar
+"POST /beneficiaries/create/ HTTP/1.1" 302 0
+"GET /beneficiaries/DE7GA472/ HTTP/1.1" 200 19990
+"GET /beneficiaries/ HTTP/1.1" 200 33965
+"GET /beneficiaries/e2a6c28c-0e54-407a-86f5-e4667442cfad/update/ HTTP/1.1" 200 19753
+Beneficiary updated: AKSHAYAKUMAR M by Akshayakumar
+"POST /beneficiaries/e2a6c28c-0e54-407a-86f5-e4667442cfad/update/ HTTP/1.1" 302 0
+"GET /beneficiaries/e2a6c28c-0e54-407a-86f5-e4667442cfad/ HTTP/1.1" 200 20250
+"GET /beneficiaries/ HTTP/1.1" 200 33965
+"GET /reports/generate/ HTTP/1.1" 200 19695
+Report generated: Vaccine Distribution Report by Akshayakumar
+"POST /reports/generate/ HTTP/1.1" 302 0
+Error in report detail: Template: C:\Users\hp\OneDrive\Desktop\Health Chain\core\templates\core\report_detail.html, Invalid filter: 'replace'
+"GET /reports/4f909c23-6aa1-4613-aba8-ad8164142645/ HTTP/1.1" 302 0
+"GET /dashboard/ HTTP/1.1" 200 135079
+"GET /reports/generate/ HTTP/1.1" 200 19695
+Report generated: Vaccine Distribution Report by Akshayakumar
+"POST /reports/generate/ HTTP/1.1" 302 0
+Error in report detail: Template: C:\Users\hp\OneDrive\Desktop\Health Chain\core\templates\core\report_detail.html, Invalid filter: 'replace'
+"GET /reports/34b9ebd4-bc9e-4d17-8f1b-6f88488653e0/ HTTP/1.1" 302 0
+"GET /dashboard/ HTTP/1.1" 200 135079
+"GET /reports/generate/ HTTP/1.1" 200 19695
+"GET /beneficiaries/ HTTP/1.1" 200 33965
+Certificate generated for Ajay
+"GET /beneficiaries/DE7GA472/certificate/ HTTP/1.1" 200 2446
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 200 12071
+Not Found: /favicon.ico
+"GET /favicon.ico HTTP/1.1" 404 6010
+"POST / HTTP/1.1" 302 0
+"GET /dashboard/ HTTP/1.1" 200 143714
+"GET /beneficiaries/ HTTP/1.1" 200 33995
+"GET /dashboard/ HTTP/1.1" 200 143378
+"GET /beneficiaries/create/ HTTP/1.1" 200 18924
+Beneficiary created: Ajith by admin
+"POST /beneficiaries/create/ HTTP/1.1" 302 0
+"GET /beneficiaries/B7RZM7V7/ HTTP/1.1" 200 20027
+"GET /analytics/ HTTP/1.1" 200 153027
+"GET /reports/generate/ HTTP/1.1" 200 19688
+"POST /reports/generate/ HTTP/1.1" 200 19739
+"POST /reports/generate/ HTTP/1.1" 200 19739
+Data exported by admin
+"GET /export/ HTTP/1.1" 200 1359
+C:\Users\hp\OneDrive\Documents\New folder\Health Chain\healthchain\settings.py changed, reloading.
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 302 0
+"GET /dashboard/ HTTP/1.1" 200 147916
+"GET /beneficiaries/create/ HTTP/1.1" 200 18924
+Beneficiary created: AKSHAYAKUMAR by admin
+"POST /beneficiaries/create/ HTTP/1.1" 302 0
+"GET /beneficiaries/2XIXCSSN/ HTTP/1.1" 200 20219
+"GET / HTTP/1.1" 200 12071
+Not Found: /favicon.ico
+"GET /favicon.ico HTTP/1.1" 404 6010
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 302 0
+"GET /dashboard/ HTTP/1.1" 200 147324
+"GET /beneficiaries/create/ HTTP/1.1" 200 18924
+Beneficiary created: Akshi by admin
+"POST /beneficiaries/create/ HTTP/1.1" 302 0
+"GET /beneficiaries/3KJDG9GP/ HTTP/1.1" 200 19966
+Certificate generated for Akshi
+"GET /beneficiaries/3KJDG9GP/certificate/ HTTP/1.1" 200 2406
+"GET /beneficiaries/3KJDG9GP/update/ HTTP/1.1" 200 20015
+Beneficiary updated: Akshi by admin
+"POST /beneficiaries/3KJDG9GP/update/ HTTP/1.1" 302 0
+"GET /beneficiaries/3KJDG9GP/ HTTP/1.1" 200 19966
+Certificate generated for Akshi
+"GET /beneficiaries/3KJDG9GP/certificate/ HTTP/1.1" 200 2406
+"GET /beneficiaries/create/ HTTP/1.1" 200 19275
+"GET /beneficiaries/ HTTP/1.1" 200 39221
+"GET /beneficiaries/?page=2& HTTP/1.1" 200 18316
+"GET /beneficiaries/?page=1&page=2 HTTP/1.1" 200 18349
+"GET /beneficiaries/create/ HTTP/1.1" 200 18924
+"GET /dashboard/ HTTP/1.1" 200 146954
+C:\Users\hp\OneDrive\Documents\New folder\Health Chain\core\views.py changed, reloading.
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 302 0
+"GET /dashboard/ HTTP/1.1" 200 147138
+"GET /beneficiaries/create/ HTTP/1.1" 200 18924
+Beneficiary created: Rithika by admin
+"POST /beneficiaries/create/ HTTP/1.1" 302 0
+"GET /beneficiaries/ROTCJH1D/ HTTP/1.1" 200 20020
+"GET /admin/ HTTP/1.1" 302 0
+"GET /admin/login/?next=/admin/ HTTP/1.1" 200 4080
+"GET /static/admin/css/base.css HTTP/1.1" 200 23100
+"GET /static/admin/css/responsive.css HTTP/1.1" 200 16273
+"GET /static/admin/css/login.css HTTP/1.1" 200 951
+"GET /static/admin/css/dark_mode.css HTTP/1.1" 200 3538
+"GET /static/admin/css/nav_sidebar.css HTTP/1.1" 200 2810
+"GET /static/admin/js/theme.js HTTP/1.1" 200 1653
+"GET /static/admin/js/nav_sidebar.js HTTP/1.1" 200 3063
+Not Found: /favicon.ico
+"GET /favicon.ico HTTP/1.1" 404 6289
+C:\Users\hp\OneDrive\Documents\New folder\Health Chain\core\views.py changed, reloading.
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 302 0
+"GET /dashboard/ HTTP/1.1" 200 150071
+"GET /beneficiaries/ROTCJH1D/send-email/ HTTP/1.1" 200 15606
+Error sending email to akshayakumar200856@gmail.com: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2b9caa7e80bsm88121525ad.8 - gsmtp')
+"POST /beneficiaries/ROTCJH1D/send-email/ HTTP/1.1" 302 0
+"GET /beneficiaries/ROTCJH1D/ HTTP/1.1" 200 20353
+"GET /beneficiaries/ROTCJH1D/send-email/ HTTP/1.1" 200 15606
+Error sending email to akshayakumar200856@gmail.com: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials d2e1a72fcca58-8351587db67sm9697331b3a.13 - gsmtp')
+"POST /beneficiaries/ROTCJH1D/send-email/ HTTP/1.1" 302 0
+"GET /beneficiaries/ROTCJH1D/ HTTP/1.1" 200 20354
+"GET /beneficiaries/ROTCJH1D/send-email/ HTTP/1.1" 200 15606
+Error sending email to akshayakumar200856@gmail.com: [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond
+- Broken pipe from ('127.0.0.1', 57823)
+Error sending email to akshayakumar200856@gmail.com: [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond
+"POST /beneficiaries/ROTCJH1D/send-email/ HTTP/1.1" 302 0
+"GET /beneficiaries/ROTCJH1D/ HTTP/1.1" 200 20357
+Certificate generated for Rithika
+"GET /beneficiaries/ROTCJH1D/certificate/ HTTP/1.1" 200 2428
+"GET /beneficiaries/create/ HTTP/1.1" 200 19275
+Beneficiary created: Akshaya by admin
+"POST /beneficiaries/create/ HTTP/1.1" 302 0
+"GET /beneficiaries/PS1I4ORN/ HTTP/1.1" 200 20155
+"GET /beneficiaries/PS1I4ORN/send-email/ HTTP/1.1" 200 15602
+Error sending email to akshayakumar.m2025ece@sece.ac.in: [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond
+"POST /beneficiaries/PS1I4ORN/send-email/ HTTP/1.1" 302 0
+"GET /beneficiaries/PS1I4ORN/ HTTP/1.1" 200 20333
+"GET /beneficiaries/PS1I4ORN/ HTTP/1.1" 200 19798
+"GET /beneficiaries/PS1I4ORN/send-email/ HTTP/1.1" 200 15602
+Error sending email to akshayakumar.m2025ece@sece.ac.in: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials d2e1a72fcca58-83515b543b0sm9372690b3a.53 - gsmtp')
+"POST /beneficiaries/PS1I4ORN/send-email/ HTTP/1.1" 302 0
+"GET /beneficiaries/PS1I4ORN/ HTTP/1.1" 200 20330
+"GET /beneficiaries/PS1I4ORN/send-email/ HTTP/1.1" 200 15602
+Error sending email to akshayakumar.m2025ece@sece.ac.in: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2b9cae6ac32sm90235715ad.83 - gsmtp')
+"POST /beneficiaries/PS1I4ORN/send-email/ HTTP/1.1" 302 0
+"GET /beneficiaries/PS1I4ORN/ HTTP/1.1" 200 20330
+C:\Users\hp\OneDrive\Documents\New folder\Health Chain\core\urls.py changed, reloading.
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 302 0
+"GET /dashboard/ HTTP/1.1" 200 151599
+"GET /beneficiaries/ROTCJH1D/send-email/ HTTP/1.1" 200 15722
+Email sent to akshayakumar200856@gmail.com by admin
+"POST /beneficiaries/ROTCJH1D/send-email/ HTTP/1.1" 302 0
+"GET /beneficiaries/ROTCJH1D/ HTTP/1.1" 200 20193
+"GET /beneficiaries/ HTTP/1.1" 200 38948
+"GET /beneficiaries/ROTCJH1D/ HTTP/1.1" 200 19822
+"GET /beneficiaries/PS1I4ORN/ HTTP/1.1" 200 19798
+"GET /beneficiaries/PS1I4ORN/send-email/ HTTP/1.1" 200 15718
+Email sent to akshayakumar.m2025ece@sece.ac.in by admin
+"POST /beneficiaries/PS1I4ORN/send-email/ HTTP/1.1" 302 0
+"GET /beneficiaries/PS1I4ORN/ HTTP/1.1" 200 20173
+C:\Users\hp\OneDrive\Documents\New folder\Health Chain\healthchain\settings.py changed, reloading.
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 302 0
+"GET /dashboard/ HTTP/1.1" 200 151599
+"GET /beneficiaries/create/ HTTP/1.1" 200 18924
+Beneficiary created: Harinivas by admin
+"POST /beneficiaries/create/ HTTP/1.1" 302 0
+"GET /beneficiaries/8JSGOKOA/ HTTP/1.1" 200 20171
+"GET /beneficiaries/8JSGOKOA/send-email/ HTTP/1.1" 200 15734
+Error sending email to akshayakumar.m2025ece@sece.ac.in: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials d2e1a72fcca58-83515b863eesm9219184b3a.60 - gsmtp')
+"POST /beneficiaries/8JSGOKOA/send-email/ HTTP/1.1" 302 0
+"GET /beneficiaries/8JSGOKOA/ HTTP/1.1" 200 20400
+Error sending email to akshayakumar.m2025ece@sece.ac.in: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials d9443c01a7336-2b9cae68476sm86340095ad.80 - gsmtp')
+- Broken pipe from ('127.0.0.1', 50585)
+"GET /beneficiaries/8JSGOKOA/send-email/ HTTP/1.1" 200 15734
+Error sending email to akshayakumar.m2025ece@sece.ac.in: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials 98e67ed59e1d1-364ebec736dsm9639033a91.3 - gsmtp')
+- Broken pipe from ('127.0.0.1', 59870)
+Error sending email to akshayakumar.m2025ece@sece.ac.in: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials 98e67ed59e1d1-364be00b175sm12229581a91.9 - gsmtp')
+"POST /beneficiaries/8JSGOKOA/send-email/ HTTP/1.1" 302 0
+"GET /beneficiaries/8JSGOKOA/ HTTP/1.1" 200 20400
+"GET /beneficiaries/8JSGOKOA/send-email/ HTTP/1.1" 200 15734
+Error sending email to akshayakumar.m2025ece@sece.ac.in: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials d2e1a72fcca58-8353f8b0228sm4866064b3a.15 - gsmtp')
+- Broken pipe from ('127.0.0.1', 50060)
+Error sending email to akshayakumar.m2025ece@sece.ac.in: (535, b'5.7.8 Username and Password not accepted. For more information, go to\n5.7.8  https://support.google.com/mail/?p=BadCredentials d2e1a72fcca58-83515b73affsm9713415b3a.55 - gsmtp')
+"POST /beneficiaries/8JSGOKOA/send-email/ HTTP/1.1" 302 0
+"GET /beneficiaries/8JSGOKOA/ HTTP/1.1" 200 20400
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 200 12071
+Not Found: /favicon.ico
+"GET /favicon.ico HTTP/1.1" 404 6870
+"GET / HTTP/1.1" 302 0
+"GET /dashboard/ HTTP/1.1" 200 153104
+Not Found: /favicon.ico
+"GET /favicon.ico HTTP/1.1" 404 6870
+Data exported by admin
+"GET /export/ HTTP/1.1" 200 1980
+Watching for file changes with StatReloader
+"GET / HTTP/1.1" 302 0
+"GET /dashboard/ HTTP/1.1" 200 153104
+Not Found: /favicon.ico
+"GET /favicon.ico HTTP/1.1" 404 6870
+"GET /analytics/ HTTP/1.1" 200 155547
+"GET /reports/generate/ HTTP/1.1" 200 19688
+Report generated: Vaccine Distribution Report by admin
+"POST /reports/generate/ HTTP/1.1" 302 0
+Error in report detail: Template: C:\Users\hp\OneDrive\Documents\New folder\Health Chain\core\templates\core\report_detail.html, Invalid filter: 'replace'
+"GET /reports/27cc403b-574a-48ec-afcc-c39dc16d3972/ HTTP/1.1" 302 0
+"GET /dashboard/ HTTP/1.1" 200 153747
+"GET /beneficiaries/ HTTP/1.1" 200 38815
+"GET /beneficiaries/create/ HTTP/1.1" 200 18924
+"GET /beneficiaries/ HTTP/1.1" 200 38815
+"GET /reports/generate/ HTTP/1.1" 200 19688
+"GET /beneficiaries/ HTTP/1.1" 200 38815
+"GET /beneficiaries/create/ HTTP/1.1" 200 18924
+"GET /beneficiaries/ HTTP/1.1" 200 38815

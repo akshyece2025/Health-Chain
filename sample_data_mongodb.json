@@ -1,0 +1,189 @@
+{
+    "database": "health_chain",
+    "collection": "vaccinations",
+    "description": "Sample vaccination records for Health Chain application testing",
+    "generated": "2026-03-26",
+    "total_records": 20,
+    "records": [
+        {
+            "beneficiary_id": "HC001",
+            "name": "Arjun Kumar",
+            "age": 28,
+            "vaccine_type": "COVID-19",
+            "dose_number": 1,
+            "vaccination_date": "2026-01-05",
+            "next_due_date": "2026-02-05"
+        },
+        {
+            "beneficiary_id": "HC002",
+            "name": "Priya Sharma",
+            "age": 32,
+            "vaccine_type": "COVID-19",
+            "dose_number": 2,
+            "vaccination_date": "2026-01-20",
+            "next_due_date": "2026-07-20"
+        },
+        {
+            "beneficiary_id": "HC003",
+            "name": "Rahul Patel",
+            "age": 25,
+            "vaccine_type": "COVID-19",
+            "dose_number": 3,
+            "vaccination_date": "2026-02-10",
+            "next_due_date": "2027-02-10"
+        },
+        {
+            "beneficiary_id": "HC004",
+            "name": "Meena Devi",
+            "age": 3,
+            "vaccine_type": "Polio",
+            "dose_number": 1,
+            "vaccination_date": "2026-01-15",
+            "next_due_date": "2026-02-15"
+        },
+        {
+            "beneficiary_id": "HC005",
+            "name": "Ravi Krishnan",
+            "age": 5,
+            "vaccine_type": "Polio",
+            "dose_number": 2,
+            "vaccination_date": "2026-02-01",
+            "next_due_date": "2026-03-01"
+        },
+        {
+            "beneficiary_id": "HC006",
+            "name": "Anjali Singh",
+            "age": 2,
+            "vaccine_type": "DPT",
+            "dose_number": 1,
+            "vaccination_date": "2026-02-20",
+            "next_due_date": "2026-03-25"
+        },
+        {
+            "beneficiary_id": "HC007",
+            "name": "Karthik Verma",
+            "age": 4,
+            "vaccine_type": "DPT",
+            "dose_number": 2,
+            "vaccination_date": "2026-03-10",
+            "next_due_date": "2026-04-10"
+        },
+        {
+            "beneficiary_id": "HC008",
+            "name": "Lakshmi Reddy",
+            "age": 6,
+            "vaccine_type": "DPT",
+            "dose_number": 3,
+            "vaccination_date": "2026-03-28",
+            "next_due_date": "2027-03-28"
+        },
+        {
+            "beneficiary_id": "HC009",
+            "name": "Suresh Babu",
+            "age": 45,
+            "vaccine_type": "Hepatitis-B",
+            "dose_number": 1,
+            "vaccination_date": "2026-02-05",
+            "next_due_date": "2026-03-05"
+        },
+        {
+            "beneficiary_id": "HC010",
+            "name": "Divya Kapoor",
+            "age": 35,
+            "vaccine_type": "Hepatitis-B",
+            "dose_number": 2,
+            "vaccination_date": "2026-03-15",
+            "next_due_date": "2026-09-15"
+        },
+        {
+            "beneficiary_id": "HC011",
+            "name": "Neha Singh",
+            "age": 8,
+            "vaccine_type": "MMR",
+            "dose_number": 1,
+            "vaccination_date": "2026-03-01",
+            "next_due_date": "2027-03-01"
+        },
+        {
+            "beneficiary_id": "HC012",
+            "name": "Rohan Sharma",
+            "age": 10,
+            "vaccine_type": "MMR",
+            "dose_number": 1,
+            "vaccination_date": "2026-03-20",
+            "next_due_date": "2027-03-20"
+        },
+        {
+            "beneficiary_id": "HC013",
+            "name": "Baby Priya",
+            "age": 1,
+            "vaccine_type": "BCG",
+            "dose_number": 1,
+            "vaccination_date": "2026-01-10",
+            "next_due_date": "2027-01-10"
+        },
+        {
+            "beneficiary_id": "HC014",
+            "name": "Baby Arjun",
+            "age": 1,
+            "vaccine_type": "BCG",
+            "dose_number": 1,
+            "vaccination_date": "2026-02-15",
+            "next_due_date": "2027-02-15"
+        },
+        {
+            "beneficiary_id": "HC015",
+            "name": "Maya Patel",
+            "age": 15,
+            "vaccine_type": "Varicella",
+            "dose_number": 1,
+            "vaccination_date": "2026-03-05",
+            "next_due_date": "2026-04-05"
+        },
+        {
+            "beneficiary_id": "HC016",
+            "name": "Aditya Kumar",
+            "age": 12,
+            "vaccine_type": "Varicella",
+            "dose_number": 1,
+            "vaccination_date": "2026-02-28",
+            "next_due_date": "2026-03-28"
+        },
+        {
+            "beneficiary_id": "HC017",
+            "name": "Vikram Rathod",
+            "age": 18,
+            "vaccine_type": "Hepatitis-A",
+            "dose_number": 1,
+            "vaccination_date": "2026-01-25",
+            "next_due_date": "2026-02-25"
+        },
+        {
+            "beneficiary_id": "HC018",
+            "name": "Priya Verma",
+            "age": 20,
+            "vaccine_type": "Hepatitis-A",
+            "dose_number": 1,
+            "vaccination_date": "2026-03-10",
+            "next_due_date": "2026-04-10"
+        },
+        {
+            "beneficiary_id": "HC019",
+            "name": "Ramesh Kumar",
+            "age": 55,
+            "vaccine_type": "Typhoid",
+            "dose_number": 1,
+            "vaccination_date": "2026-03-01",
+            "next_due_date": "2027-03-01"
+        },
+        {
+            "beneficiary_id": "HC020",
+            "name": "Shyam Bhatt",
+            "age": 60,
+            "vaccine_type": "Typhoid",
+            "dose_number": 1,
+            "vaccination_date": "2026-02-10",
+            "next_due_date": "2027-02-10"
+        }
+    ]
+}
